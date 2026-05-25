@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Local Vector Database 
+chroma_db/
+chroma.db/
+
+# Temporary storage and caches
+__pycache__/
+*.pyc
+temp_*
+.streamlit/
+
+# User raw PDFs (optional, prevents uploading your test documents)
+*.pdf
